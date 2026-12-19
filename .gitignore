@@ -1,0 +1,13 @@
+# Large raw archives (>100 MB GitHub limit)
+*.zip
+Tennis Schema/tennis_data.zip
+
+# Scratch / temporary notebooks
+test.ipynb
+.ipynb_checkpoints/
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
